@@ -37,7 +37,7 @@ extension=sqlite3
 или вручную:
 ```bash
 php database/init.php --seed     # создать БД + демо-данные (один раз)
-php -S localhost:8000 router.php # запустить сервер
+php -S localhost:8000 -t public router.php  # запустить сервер
 ```
 Открыть: <http://localhost:8000>
 

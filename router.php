@@ -1,9 +1,10 @@
 <?php
 /**
  * Роутер для встроенного сервера PHP.
- * Запуск:  php -S localhost:8000 router.php
+ * Запуск:  php -S localhost:8000 -t public router.php
  *
- * Отдаёт статические файлы из public/ как есть, остальное — во front controller.
+ * docroot = public/, поэтому `return false` отдаёт статику оттуда же.
+ * Всё остальное направляется во front controller.
  */
 $uri  = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $file = __DIR__ . '/public' . $uri;

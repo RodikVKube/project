@@ -10,4 +10,4 @@ if [ ! -f database/korochki.sqlite ]; then
 fi
 
 echo "Сервер: http://localhost:8000"
-php -S localhost:8000 router.php
+php -S localhost:8000 -t public router.php
