@@ -1,0 +1,35 @@
+/* Рамка-макет смартфона 390×844 px для статичных дизайн-страниц (Модуль 2) */
+body.mockup {
+    background: #e9eaee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 28px 16px;
+    min-height: 100vh;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+.mockup-title { color: #555; font-size: 14px; }
+.phone {
+    width: 390px;
+    height: 844px;
+    background: #fafafa;
+    border-radius: 38px;
+    border: 10px solid #1a1a1a;
+    box-shadow: 0 24px 60px rgba(0,0,0,.25);
+    overflow: hidden;
+    position: relative;
+}
+.phone .notch {
+    position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+    width: 150px; height: 26px; background: #1a1a1a; border-radius: 0 0 16px 16px; z-index: 50;
+}
+.phone .screen { width: 100%; height: 100%; overflow-y: auto; }
+/* Внутри рамки контент идёт во всю ширину телефона */
+.phone .container { padding: 0 16px; }
+.phone .page { padding: 20px 16px 40px; }
+.phone .site-header { position: static; }
+.phone .header-inner { height: 56px; }
+.phone .nav a:not(.btn) { display: none; }
+.phone .features { grid-template-columns: 1fr; }
+.phone .slide { aspect-ratio: 4 / 3; }

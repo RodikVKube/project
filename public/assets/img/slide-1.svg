@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525" role="img" aria-label="Онлайн-обучение">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf3ee"/><stop offset="1" stop-color="#d7e9df"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="525" fill="url(#g1)"/>
+  <circle cx="980" cy="120" r="170" fill="#2f6f4f" opacity="0.08"/>
+  <circle cx="180" cy="430" r="120" fill="#2f6f4f" opacity="0.08"/>
+  <g transform="translate(470,150)" fill="none" stroke="#2f6f4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="40" width="260" height="170" rx="16" fill="#ffffff"/>
+    <path d="M30 95 H230 M30 130 H190 M30 165 H210"/>
+    <path d="M130 -30 L255 30 L130 90 L5 30 Z" fill="#2f6f4f" stroke="none"/>
+    <path d="M55 55 V100 c0 22 34 38 75 38 s75-16 75-38 V55" stroke="#ffffff"/>
+  </g>
+  <text x="600" y="370" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#1a1a1a">Учитесь онлайн</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#6b7280">Дополнительное профессиональное образование</text>
+</svg>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Макет 390×844 — Панель администратора</title>
+<link rel="stylesheet" href="../public/assets/css/style.css">
+<link rel="stylesheet" href="frame.css">
+</head>
+<body class="mockup">
+<div class="mockup-title">Панель администратора · 390 × 844</div>
+<div class="phone">
+    <div class="notch"></div>
+    <div class="screen">
+        <header class="site-header"><div class="container header-inner">
+            <a class="brand" href="#"><img src="../public/assets/img/logo.svg" width="28" height="28" alt="">
+                <span>Корочки<span class="brand-dot">.</span>есть</span></a>
+            <nav class="nav"><a class="btn btn-ghost" href="#">Выйти</a></nav>
+        </div></header>
+        <main class="container page">
+            <div class="section-head"><div><h1>Заявки</h1><p class="muted" style="margin:0">Всего: 7</p></div></div>
+            <form class="toolbar">
+                <div class="field grow"><label>Поиск</label><input placeholder="Логин, ФИО или курс"></div>
+                <div class="field"><label>Статус</label><select><option>Все статусы</option><option>Новая</option><option>Идет обучение</option><option>Обучение завершено</option></select></div>
+                <button class="btn btn-primary" type="button">Применить</button>
+            </form>
+            <div class="table-wrap">
+                <table class="data">
+                    <thead><tr><th>№</th><th>Пользователь</th><th>Курс</th><th>Дата</th><th>Статус</th><th></th></tr></thead>
+                    <tbody>
+                        <tr><td>#5</td><td><strong>Пётр Петров</strong><br><span class="muted">petrov22</span></td><td>Основы БД</td><td>05.11.2026</td><td><span class="badge badge-new">Новая</span></td>
+                            <td><div class="status-form"><select><option>Новая</option><option>Идет обучение</option></select><button class="btn btn-primary btn-sm" type="button">OK</button></div></td></tr>
+                        <tr><td>#2</td><td><strong>Иван Иванов</strong><br><span class="muted">ivanov1</span></td><td>Веб-дизайн</td><td>15.09.2026</td><td><span class="badge badge-prog">Идет обучение</span></td>
+                            <td><div class="status-form"><select><option>Идет обучение</option><option>Завершено</option></select><button class="btn btn-primary btn-sm" type="button">OK</button></div></td></tr>
+                        <tr><td>#3</td><td><strong>Иван Иванов</strong><br><span class="muted">ivanov1</span></td><td>Основы БД</td><td>10.06.2026</td><td><span class="badge badge-done">Завершено</span></td>
+                            <td><div class="status-form"><select><option>Завершено</option></select><button class="btn btn-primary btn-sm" type="button">OK</button></div></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <nav class="pagination"><span class="disabled">‹</span><span class="current">1</span><a href="#">2</a><a href="#">›</a></nav>
+        </main>
+    </div>
+</div>
+</body>
+</html>

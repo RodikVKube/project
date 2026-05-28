@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525" role="img" aria-label="Базы данных">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf3ee"/><stop offset="1" stop-color="#cfe6da"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="525" fill="url(#g4)"/>
+  <circle cx="230" cy="140" r="150" fill="#2f6f4f" opacity="0.08"/>
+  <circle cx="990" cy="430" r="140" fill="#2f6f4f" opacity="0.08"/>
+  <g transform="translate(520,120)" fill="#ffffff" stroke="#2f6f4f" stroke-width="8">
+    <ellipse cx="80" cy="30" rx="80" ry="28"/>
+    <path d="M0 30 V90 c0 15 36 28 80 28 s80-13 80-28 V30" fill="#ffffff"/>
+    <path d="M0 90 V150 c0 15 36 28 80 28 s80-13 80-28 V90" fill="#ffffff"/>
+    <path d="M0 30 c0 15 36 28 80 28 s80-13 80-28" fill="none"/>
+    <path d="M0 90 c0 15 36 28 80 28 s80-13 80-28" fill="none"/>
+  </g>
+  <text x="600" y="400" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#1a1a1a">Проектирование баз данных</text>
+</svg>
