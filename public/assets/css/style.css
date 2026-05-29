@@ -1,12 +1,8 @@
-/* ============================================================
-   «Корочки.есть» — минималистичная светлая тема
-   ============================================================ */
-
 :root {
     --bg:        #fafafa;
     --surface:   #ffffff;
     --text:      #1a1a1a;
-    --muted:     #6b7280;
+    --muted:     #000000;  /*#6b7280*/;
     --line:      #e7e7e9;
     --accent:    #2f6f4f;   /* спокойный зелёный */
     --accent-ink:#ffffff;
@@ -21,9 +17,13 @@
     --gap:       20px;
 }
 
-* { box-sizing: border-box; }
+* { 
+    box-sizing: border-box; 
+    }
 
-html { -webkit-text-size-adjust: 100%; }
+html { 
+    -webkit-text-size-adjust: 100%; 
+    }
 
 body {
     margin: 0;
@@ -45,7 +45,7 @@ body {
 }
 
 a { color: var(--accent); text-decoration: none; transition: color .15s ease; }
-a:hover { color: #24573e; }
+a:hover { color: #FFFFFF; }
 
 h1, h2, h3 { line-height: 1.2; font-weight: 650; letter-spacing: -.01em; }
 h1 { font-size: 1.9rem; margin: 0 0 .4em; }
@@ -128,10 +128,10 @@ textarea { resize: vertical; min-height: 96px; }
     padding: 11px 18px; transition: transform .08s ease, background .15s ease, border-color .15s ease;
 }
 .btn:active { transform: translateY(1px); }
-.btn-primary { background: var(--accent); color: var(--accent-ink); }
-.btn-primary:hover { background: #275f43; color: #fff; }
-.btn-ghost { background: transparent; border-color: var(--line); color: var(--text); }
-.btn-ghost:hover { border-color: var(--muted); }
+.btn-primary { background: var(--accent); color: #ffffff; }
+.btn-primary:hover { background: #275f43; color: #ffffff; }
+.btn-ghost { background: transparent; border-color: var(--line); color: var(--accent); }
+.btn-ghost:hover { border-color: var(--accent); background: var(--accent-soft); }
 .btn-block { width: 100%; }
 .btn-sm { padding: 7px 12px; font-size: .85rem; }
 
